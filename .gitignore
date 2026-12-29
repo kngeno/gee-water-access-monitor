@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# GEE exports (large files, go to Drive)
+*.tif
+*.tiff
+*.geojson
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# Credentials — never commit
+*.env
+*secrets*
+*credentials*
+*token*
+*key*.json
+service-account*.json
